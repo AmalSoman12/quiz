@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#0b1f3a" />
+  <title>🇮🇳 Independence Day Quiz</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg"></div>
+  <main class="app">
+    <section id="loginScreen" class="card hero">
+      <div class="flag"><span></span><span></span><span></span></div>
+      <p class="eyebrow">MALLU BONDSPHERE PRESENTS</p>
+      <h1>🇮🇳 Independence Day Quiz</h1>
+      <p class="lead">20 questions • 15 seconds each • no going back</p>
+      <div class="rules">
+        <p>🔒 Full-screen quiz mode</p>
+        <p>⏱️ Automatic next question when time expires</p>
+        <p>🚫 Copy, paste, right-click and text selection disabled</p>
+        <p>👁️ Tab/window focus changes are recorded as suspicious activity</p>
+      </div>
+      <button id="googleBtn" class="primary">Continue with Google</button>
+      <p class="tiny">Anti-cheat features make ordinary cheating harder, but no normal browser website can physically prevent screenshots or a second device.</p>
+    </section>
+
+    <section id="quizScreen" class="card hidden">
+      <header class="quizHeader">
+        <div>
+          <p class="eyebrow">INDEPENDENCE DAY QUIZ</p>
+          <div id="playerName" class="player"></div>
+        </div>
+        <div class="scoreBox">Score <b id="score">0</b></div>
+      </header>
+      <div class="progress"><div id="progressBar"></div></div>
+      <div class="timerRow">
+        <span id="questionCount">Question 1 / 20</span>
+        <span id="timer">15</span>
+      </div>
+      <div class="timerTrack"><div id="timerBar"></div></div>
+      <article>
+        <h2 id="question"></h2>
+        <div id="options" class="options"></div>
+      </article>
+      <button id="nextBtn" class="primary next" disabled>Next →</button>
+      <p id="warning" class="warning hidden"></p>
+    </section>
+
+    <section id="resultScreen" class="card hidden hero">
+      <div class="resultIcon">🏆</div>
+      <p class="eyebrow">QUIZ COMPLETE</p>
+      <h1 id="resultTitle">Well played!</h1>
+      <div class="resultScore"><span id="finalScore">0</span><small>/ 20</small></div>
+      <p id="activitySummary"></p>
+      <div class="leaderboard">
+        <h2>🏅 Leaderboard</h2>
+        <div id="leaderboardRows"></div>
+      </div>
+      <button id="signOutBtn" class="secondary">Sign out</button>
+    </section>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
